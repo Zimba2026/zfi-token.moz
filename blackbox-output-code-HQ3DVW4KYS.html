@@ -1,0 +1,327 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ZFI - Zimba Filantropia Investimentos</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            font-family: 'Roboto', sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background-color: #f9f9f9;
+        }
+        header {
+            background-color: #003366;
+            color: white;
+            padding: 1rem 0;
+            position: fixed;
+            width: 100%;
+            top: 0;
+            z-index: 100;
+        }
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 2rem;
+        }
+        .logo h1 {
+            font-size: 2rem;
+        }
+        .nav-links {
+            list-style: none;
+            display: flex;
+        }
+        .nav-links li {
+            margin-left: 2rem;
+        }
+        .nav-links a {
+            color: white;
+            text-decoration: none;
+            transition: color 0.3s;
+        }
+        .nav-links a:hover {
+            color: #00aaff;
+        }
+        .cta-button {
+            background-color: #00aaff;
+            color: white;
+            border: none;
+            padding: 0.5rem 1rem;
+            cursor: pointer;
+            border-radius: 5px;
+            transition: background 0.3s;
+        }
+        .cta-button:hover {
+            background-color: #0077cc;
+        }
+        #hero {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 5rem 2rem 2rem;
+            max-width: 1200px;
+            margin: 0 auto;
+            background-color: white;
+        }
+        .hero-content {
+            flex: 1;
+        }
+        .hero-content h2 {
+            font-size: 2.5rem;
+            margin-bottom: 1rem;
+        }
+        .hero-image img {
+            max-width: 100%;
+            height: auto;
+        }
+        section {
+            padding: 4rem 2rem;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        section:nth-child(even) {
+            background-color: #f0f0f0;
+        }
+        h2 {
+            text-align: center;
+            margin-bottom: 2rem;
+            font-size: 2rem;
+        }
+        .container {
+            text-align: center;
+        }
+        .benefits-grid, .team-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 2rem;
+            margin-top: 2rem;
+        }
+        .benefit, .team-member {
+            background: white;
+            padding: 2rem;
+            border-radius: 8px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+        .benefit i {
+            font-size: 3rem;
+            color: #00aaff;
+            margin-bottom: 1rem;
+        }
+        .timeline {
+            display: flex;
+            justify-content: space-around;
+            flex-wrap: wrap;
+        }
+        .timeline-item {
+            background: white;
+            padding: 1rem;
+            border-radius: 8px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+            width: 30%;
+            margin-bottom: 1rem;
+        }
+        form {
+            display: flex;
+            flex-direction: column;
+            max-width: 400px;
+            margin: 0 auto;
+        }
+        form input, form textarea {
+            margin-bottom: 1rem;
+            padding: 0.5rem;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+        }
+        footer {
+            background-color: #003366;
+            color: white;
+            text-align: center;
+            padding: 1rem;
+        }
+        @media (max-width: 768px) {
+            nav {
+                flex-direction: column;
+            }
+            .nav-links {
+                margin-top: 1rem;
+            }
+            #hero {
+                flex-direction: column;
+            }
+        }
+    </style>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="logo">
+                <h1>ZFI</h1>
+            </div>
+            <ul class="nav-links">
+                <li><a href="#sobre">Sobre</a></li>
+                <li><a href="#beneficios">Benefícios</a></li>
+                <li><a href="#como-funciona">Como Funciona</a></li>
+                <li><a href="#roadmap">Roadmap</a></li>
+                <li><a href="#equipe">Equipe</a></li>
+                <li><a href="#contato">Contato</a></li>
+            </ul>
+            <button class="cta-button">Investir Agora</button>
+        </nav>
+    </header>
+
+    <section id="hero">
+        <div class="hero-content">
+            <h2>Investimento Ético com Impacto Social</h2>
+            <p>ZFI é uma criptomoeda construída na rede Stellar, focada em filantropia e finanças sustentáveis. Junte-se a nós para transformar investimentos em ações positivas.</p>
+            <button class="cta-button">Saiba Mais</button>
+        </div>
+        <div class="hero-image">
+            <img src="https://via.placeholder.com/600x400?text=ZFI+Logo" alt="ZFI Logo">
+        </div>
+    </section>
+
+    <section id="sobre">
+        <div class="container">
+            <h2>Sobre ZFI</h2>
+            <p>ZFI – Zimba Filantropia Investimentos é uma criptomoeda inovadora na rede Stellar, projetada para promover investimentos éticos. Cada transação contribui para causas filantrópicas, combinando finanças modernas com responsabilidade social.</p>
+            <ul>
+                <li><i class="fas fa-shield-alt"></i> Segurança garantida pela rede Stellar.</li>
+                <li><i class="fas fa-hand-holding-heart"></i> 10% de cada transação destinada a projetos sociais.</li>
+                <li><i class="fas fa-chart-line"></i> Potencial de crescimento sustentável.</li>
+            </ul>
+        </div>
+    </section>
+
+    <section id="beneficios">
+        <div class="container">
+            <h2>Benefícios</h2>
+            <div class="benefits-grid">
+                <div class="benefit">
+                    <i class="fas fa-lock"></i>
+                    <h3>Segurança</h3>
+                    <p>Transações rápidas e seguras na Stellar, com baixa taxa de carbono.</p>
+                </div>
+                <div class="benefit">
+                    <i class="fas fa-heart"></i>
+                    <h3>Filantropia</h3>
+                    <p>Parte dos lucros financia educação e saúde em comunidades carentes.</p>
+                </div>
+                <div class="benefit">
+                    <i class="fas fa-coins"></i>
+                    <h3>Investimento</h3>
+                    <p>Retornos atraentes com foco em longo prazo e ética.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="como-funciona">
+        <div class="container">
+            <h2>Como Funciona</h2>
+            <ol>
+                <li>Registre-se em nossa plataforma segura.</li>
+                <li>Compre ZFI via exchange Stellar.</li>
+                <li>Invista e veja seu impacto social crescer.</li>
+            </ol>
+            <p>Para mais detalhes, visite nossa documentação técnica.</p>
+        </div>
+    </section>
+
+    <section id="roadmap">
+        <div class="container">
+            <h2>Roadmap</h2>
+            <div class="timeline">
+                <div class="timeline-item">
+                    <h3>2023: Lançamento</h3>
+                    <p>Introdução da ZFI na rede Stellar.</p>
+                </div>
+                <div class="timeline-item">
+                    <h3>2024: Expansão</h3>
+                    <p>Parcerias com ONGs e listagem em exchanges.</p>
+                </div>
+                <div class="timeline-item">
+                    <h3>2025: Inovação</h3>
+                    <p>Novos recursos e adoção global.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="equipe">
+        <div class="container">
+            <h2>Equipe</h2>
+            <div class="team-grid">
+                <div class="team-member">
+                    <img src="https://via.placeholder.com/150?text=CEO" alt="CEO">
+                    <h3>João Silva</h3>
+                    <p>CEO e Fundador</p>
+                </div>
+                <div class="team-member">
+                    <img src="https://via.placeholder.com/150?text=CTO" alt="CTO">
+                    <h3>Maria Santos</h3>
+                    <p>CTO</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contato">
+        <div class="container">
+            <h2>Contato</h2>
+            <form>
+                <input type="text" placeholder="Nome" required>
+                <input type="email" placeholder="Email" required>
+                <textarea placeholder="Mensagem"></textarea>
+                <button type="submit">Enviar</button>
+            </form>
+            <p>Email: contato@zfi.com | Twitter: @ZFI_Official</p>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2023 ZFI – Zimba Filantropia Investimentos. Todos os direitos reservados.</p>
+    </footer>
+
+    <script>
+        // Scroll suave para links de navegação
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                document.querySelector(this.getAttribute('href')).scrollIntoView({
+                    behavior: 'smooth'
+                });
+            });
+        });
+
+        // Animação simples ao rolar
+        window.addEventListener('scroll', () => {
+            const sections = document.querySelectorAll('section');
+            sections.forEach(section => {
+                const rect = section.getBoundingClientRect();
+                if (rect.top < window.innerHeight - 100) {
+                    section.style.opacity = '1';
+                    section.style.transform = 'translateY(0)';
+                }
+            });
+        });
+
+        // Inicializar seções invisíveis
+        document.querySelectorAll('section').forEach(section => {
+            section.style.opacity = '0';
+            section.style.transform = 'translateY(20px)';
+            section.style.transition = 'opacity 0.5s, transform 0.5s';
+        });
+    </script>
+</body>
+</html>
